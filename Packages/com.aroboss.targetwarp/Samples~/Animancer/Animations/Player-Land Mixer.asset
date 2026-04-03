@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5a8877f26e7a6a43aaf06fade1a064a, type: 3}
+  m_Name: Player-Land Mixer
+  m_EditorClassIdentifier: 
+  _Transition:
+    rid: 2879811440432644098
+  references:
+    version: 2
+    RefIds:
+    - rid: 2879811440432644098
+      type: {class: LinearMixerTransition, ns: Animancer, asm: Kybernetik.Animancer}
+      data:
+        _FadeDuration: 0.25
+        _Speed: 1
+        _Events:
+          _NormalizedTimes: []
+          _Callbacks: []
+          _Names: []
+        _Animations:
+        - {fileID: -9098803823909532060, guid: 01b85ed0988178443a6e2a707f2c53fb, type: 3}
+        - {fileID: 3062299877480904481, guid: 4f12adfcd5bd1334c955eea5215f4630, type: 3}
+        - {fileID: -2817517482862745934, guid: a80359320dc9c194d9cbb1109dcf7def, type: 3}
+        _Speeds: []
+        _SynchronizeChildren: 00
+        _Thresholds:
+        - 0
+        - 2
+        - 6
+        _DefaultParameter: 0
+        _ExtrapolateSpeed: 1
+        _ParameterName: {fileID: 11400000, guid: a93aac3f3455eb54a879efe2551ed034,
+          type: 2}

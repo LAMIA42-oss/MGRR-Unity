@@ -1,0 +1,10 @@
+The Example Scene was made in URP.
+
+For the others: Select the Materials under 
+"Assets\Aroboss\Motion Warp\Example\Background\Environment\Art\Materials" 
+and 
+"Assets\Aroboss\Motion Warp\Example\Background\Character". 
+
+Select them all and turn the Shader (top right in the inspector) to:
+Built in Render Pipeline (BIRP) => Standart.
+High Definition Render Pipeline (HDRP) => HDRP/Lit

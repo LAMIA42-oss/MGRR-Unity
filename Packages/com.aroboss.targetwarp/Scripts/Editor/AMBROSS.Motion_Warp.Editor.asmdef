@@ -1,0 +1,18 @@
+{
+    "name": "AMBROSS.Aroboss.Motion_Warp.Editor",
+    "rootNamespace": "Aroboss.Motion_Warp",
+    "references": [
+        "GUID:36f6b0373e1086440b4e0d7c3622addf"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

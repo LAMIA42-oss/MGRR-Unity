@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 2c9526397e363004199d8fbf0f74b90c
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196526
+  packageName: Starter Assets - ThirdPerson | Updates in new CharacterController
+    package
+  packageVersion: 1.1.5
+  assetPath: Assets/StarterAssets/Environment/Art/Materials/GreyBlue_Mat.mat
+  uploadId: 691128

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 23e524fb6a4a19849b0b61193bdfa7af
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 196526
+  packageName: Starter Assets - ThirdPerson | Updates in new CharacterController
+    package
+  packageVersion: 1.1.5
+  assetPath: Assets/StarterAssets/Environment/Prefabs/Box_100x100x100_Prefab.prefab
+  uploadId: 691128

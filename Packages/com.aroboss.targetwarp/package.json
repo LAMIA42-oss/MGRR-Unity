@@ -1,0 +1,30 @@
+{
+  "name": "com.aroboss.targetwarp",
+  "displayName": "TargetWarp",
+  "version": "2.3.5",
+  "description": "<b><color=#2E8B57>TargetWarp: Motion Warping</color></b> gives you precise <b>control</b> over 3D <b>Root Motion animations</b>.\nCustomize warp frames to accurately reach any point in world space! \n\nIncludes support for \n - dynamic targets\n - subtractive motion\n - paired warping for synced interactions.\n - Animancer integration sample available (requires Animancer Pro).\n\n<b>Questions? Join our <color=#2E8B57>Discord: https://discord.gg/TP6f7p38MX</color></b>",
+  "unity": "2022.3",
+  "author": {
+    "name": "Aroboss",
+    "email": "nixonbusinessmail@gmail.com"
+  },
+  "keywords": [
+    "Animation",
+    "Motion",
+    "Warping"
+  ],
+  "category": "Animation",
+  "samples": [
+    {
+      "displayName": "Base Samples 'Mecanim'",
+      "description": "Demonstration of using TargetWarp the Unity Animation System 'Mecanim'.",
+      "path": "Samples~/Example"
+    },
+    {
+      "displayName": "Animancer Samples",
+      "description": "Demonstration of using TargetWarp with Animancer. REQUIRES: Animancer Pro from the Asset Store.",
+      "path": "Samples~/Animancer"
+    }
+  ],
+  "unityRelease": "17f1"
+}

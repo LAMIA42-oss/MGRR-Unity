@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 865418fe9832bb441b8e2cbcb4cfd62e, type: 3}
+  m_Name: Enemy_Attack_Swing_Low Motion
+  m_EditorClassIdentifier: 
+  clip: {fileID: -8331924986831212783, guid: 5e40e7d75000f414792af33b63554041, type: 3}
+  targetObject: {fileID: 919132149155446097, guid: 36078ab0369161e49a29d349ae3e0739,
+    type: 3}
+  frameDatas:
+  - frame: 22
+    distanceToEndFrame: {x: 0.0015160032, y: 0, z: 0.9964805}
+  - frame: 23
+    distanceToEndFrame: {x: 0.004834026, y: 0, z: 0.8971269}
+  - frame: 24
+    distanceToEndFrame: {x: 0.00927408, y: 0, z: 0.7876794}
+  - frame: 25
+    distanceToEndFrame: {x: 0.015437465, y: 0, z: 0.6720307}
+  - frame: 26
+    distanceToEndFrame: {x: 0.023652814, y: 0, z: 0.5540731}
+  - frame: 27
+    distanceToEndFrame: {x: 0.033876877, y: 0, z: 0.43769932}
+  - frame: 28
+    distanceToEndFrame: {x: 0.04615329, y: 0, z: 0.32680178}
+  - frame: 29
+    distanceToEndFrame: {x: 0.0604457, y: 0, z: 0.2252729}
+  - frame: 30
+    distanceToEndFrame: {x: 0.06429541, y: 0, z: 0.13508785}
+  - frame: 31
+    distanceToEndFrame: {x: 0.037610736, y: 0, z: 0.058540583}
+  - frame: 32
+    distanceToEndFrame: {x: 0, y: 0, z: 0}
+  totalRootMotion: {x: 0.0012895265, y: 0, z: 1.6292262}
+  totalRootMotionUntilWarpStartFrame: {x: -0.036839616, y: 0, z: 0.6317553}
+  totalRootMotionBetweenWarpStartAndEndFrame: {x: 0.0015160032, y: 0, z: 0.9964805}
+  startFrame: 22
+  endFrame: 32
+  rotationPercentage: 2

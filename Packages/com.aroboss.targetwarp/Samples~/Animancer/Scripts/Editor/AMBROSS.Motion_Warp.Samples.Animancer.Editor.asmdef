@@ -1,0 +1,24 @@
+{
+    "name": "AMBROSS.Aroboss.Motion_Warp.Samples.Animancer.Editor",
+    "rootNamespace": "Aroboss.Motion_Warp.Samples.Animancer.Editor",
+    "references": [
+        "GUID:36f6b0373e1086440b4e0d7c3622addf"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.kybernetik.animancer",
+            "expression": "",
+            "define": "ANIMANCER_INSTALLED"
+        }
+    ],
+    "noEngineReferences": false
+}
